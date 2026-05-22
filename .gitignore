@@ -3,8 +3,6 @@ __pycache__/
 *.pyc
 venv/
 .env
-#Modele ML
-models/*.pkl
 # Fichier OS
 .DS_Store
 Thumbs.db
